@@ -1,0 +1,6 @@
+{
+  "name": "VidyaSetu Student Portal",
+  "description": "Student registration portal with document uploads, fee tracking, and a protected admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
